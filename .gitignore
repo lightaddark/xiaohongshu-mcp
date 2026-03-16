@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Environment files
+.env
+.env.*
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test files
+test-*.ts
+test/
+*-test.ts
+try-*.ts
+auto-login.ts
+remote-login.ts
+test-cookie.ts
+test-publish.ts
+
+# Images (local testing)
+images/
+
+# Credentials (IMPORTANT)
+*.credentials.json
+credentials.json
+.xhs-mcp-config.json
+
+# Temporary files
+*.tmp
+*.temp
